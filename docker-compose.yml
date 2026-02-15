@@ -32,6 +32,8 @@ services:
 
     ports:
       - "5000:5000"
+      
+    restart: always  
 
     environment:
       - MYSQL_HOST=mysql
